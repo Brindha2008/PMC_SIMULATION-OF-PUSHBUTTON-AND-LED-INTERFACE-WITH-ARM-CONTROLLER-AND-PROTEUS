@@ -314,4 +314,80 @@ void assert_failed(uint8_t *file, uint32_t line)
 Interfacing a digital output and digital input  with ARM microcontroller are simulated in proteus and the results are verified.
 
 
+	...
+ .
 
+ .
+
+ .
+ .
+ .
+ .
+ .
+
+ .
+ .
+
+ .
+ ..
+
+ .
+ .
+ 	...
+ .
+
+ .
+
+ .
+ .
+ .
+ .
+ .
+
+ .
+ .
+
+ .
+ ..
+
+ .
+ .
+ 	...
+ .
+
+ .
+
+ .
+ .
+ .
+ .
+ .
+
+ .
+ .
+
+ .
+ ..
+
+ .
+ .
+ 	...
+ .
+
+ .
+
+ .
+ .
+ .
+ .
+ .
+
+ .
+ .
+
+ .
+ ..
+
+ .
+ .
+ 
